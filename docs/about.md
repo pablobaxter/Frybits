@@ -1,10 +1,5 @@
 # About Me
 
-<figure markdown="span">
-  ![Me and kiddo](assets/images/me.jpg){ loading=lazy }
-  <figcaption>Me and my kiddo backpacking</figcaption>
-</figure>
-
 My name is Pablo Baxter, and I've been the owner of the frybits.com domain for the past 7 years. This website is mainly about the work I do or the hobbies I have, though I may occasionally blog on it as well.
 
 I am an Android Engineer, though lately I've been dabbling in the wonderful world of Android Build Engineering and Developer Experience.
